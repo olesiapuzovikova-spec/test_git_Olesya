@@ -1,0 +1,72 @@
+@import "components/hero.css";
+@import "components/content.css";
+@import "components/footer.css";
+
+/* ================= BASICS ================= */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0b1d26;
+    font-family: 'Montserrat', sans-serif;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* ================================
+    LAYOUT
+================================ */
+
+.container {
+    width: 1462px;          /* як у Figma */
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+/* Текст */
+h1, h2 {
+    font-weight: 700;
+}
+
+.read-more {
+    color: #E5C485;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* ================================
+    SECTION BLOCK
+================================ */
+
+.section {
+    padding: 160px 0;
+    position: relative;
+}
+
+/* НОМЕР 01/02/03 */
+.section-number {
+    position: absolute;
+    font-size: 240px;
+    font-weight: 700;
+    opacity: 0.08;
+    left: -40px;
+    top: -60px;
+    pointer-events: none;
+}
