@@ -1,0 +1,84 @@
+@font-face {
+    font-family: 'Poppins-Light';
+    src: url('src/fons/Poppins-Light.woff2') format('woff2'),
+        url('src/fons/Poppins-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins-Regular';
+    src: url('src/fons/Poppins-Regular.woff2') format('woff2'),
+        url('src/fons/Poppins-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins-bold';
+    src: url('src/fons/Poppins.woff2') format('woff2'),
+        url('src/fons/Poppins.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins-SemiBold.';
+    src: url('src/fons/Poppins-SemiBold.woff2') format('woff2'),
+        url('src/fons/Poppins-SemiBold.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poppins-Medium';
+    src: url('src/fons/Poppins-Medium.woff2') format('woff2'),
+        url('src/fons/Poppins-Medium.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* ===== POPPINS ===== */
+
+
+@font-face {
+  font-family: "Poppins-SemiBold";
+  src: url("src/fons/Poppins-SemiBold.woff2") format("woff2"),
+       url("src/fons/Poppins-SemiBold.woff") format("woff");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins-Light";
+  src: url("src/fons/Poppins-Light.woff2") format("woff2"),
+       url("src/fons/Poppins-Light.woff") format("woff");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ===== OPEN SANS (для меню як у макеті) ===== */
+@font-face {
+  font-family: "OpenSans-ExtraBold";
+  src: url("src/fons/OpenSans-Extrabold.woff2") format("woff2"),
+       url("src/fons/OpenSans-Extrabold.woff") format("woff");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "OpenSans-Bold";
+  src: url("src/fons/OpenSans-Bold.woff2") format("woff2"),
+       url("src/fons/OpenSans-Bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

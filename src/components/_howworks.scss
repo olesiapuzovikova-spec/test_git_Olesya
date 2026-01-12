@@ -1,0 +1,113 @@
+.howworks {
+  background: #fff;
+  padding: 90px 0 90px;
+}
+
+.howworks__container {
+  text-align: center;
+}
+
+
+.howworks__top {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.howworks__num,
+.howworks__label {
+  font-family: $font-regular;
+  font-size: 14px;
+  color: $pr-main-color;
+  opacity: 0.95;
+}
+
+
+.howworks__title {
+  font-family: $font-light;   
+  font-size: 44px;
+  line-height: 1.15;
+  color: $pr-color-4;
+  margin: 0 0 54px;
+}
+
+.howworks__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0; 
+  align-items: start;
+}
+
+.howworks__item {
+  position: relative;
+  padding: 0 36px; 
+}
+
+
+.howworks__item:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 58px;               
+  right: -14px;             
+  width: 28px;
+  height: 124px;
+  background: url("../img/arrow_ourSimple.png") center/contain no-repeat;
+  opacity: 0.95;
+  pointer-events: none;
+}
+
+/* icon */
+.howworks__icon {
+  height: 72px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 18px;
+
+  img {
+    width: 62px;
+    height: auto;
+    display: block;
+  }
+}
+
+/* STEP title */
+.howworks__step {
+  font-family: $font-medium;   
+  font-size: 14px;
+  letter-spacing: 0.6px;
+  color: $pr-color-4;
+  margin: 0 0 12px;
+}
+
+/* text */
+.howworks__text {
+  font-family: $font-regular;
+  font-size: 14px;
+  line-height: 1.7;
+  color: $pr-color-4;
+  opacity: 0.75;
+  margin: 0;
+}
+
+@media (max-width: 1100px) {
+  .howworks__grid {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 60px;
+  }
+
+  .howworks__item:not(:last-child)::after {
+    display: none; 
+  }
+}
+
+@media (max-width: 640px) {
+  .howworks__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .howworks__title {
+    font-size: 34px;
+    margin-bottom: 32px;
+  }
+}

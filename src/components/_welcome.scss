@@ -1,0 +1,126 @@
+
+.welcome {
+  padding: 90px 0 90px;
+  background: $color-bg;
+}
+
+.welcome__grid {
+  display: grid;
+  grid-template-columns: 512px 578px;
+  column-gap: 70px;                  
+  justify-content: center;           
+}
+
+/* ===== LEFT CARD 512x420 ===== */
+.welcome__card {
+  position: relative;
+  width: 512px;
+  height: 420px;
+  background: $light-3-main-color;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+/* картинка всередині */
+.welcome__img {
+  width: 100%;
+  height: auto;
+
+  max-width: 440px;   
+  max-height: 415px;  
+  object-fit: contain;
+  display: block;
+}
+
+
+/* WELCOME на папері, без фону */
+.welcome__badge {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 50px;                
+
+  background: none;
+  padding: 0;
+
+  font-family: $font-bold;
+  font-size: 27px;
+  letter-spacing: 1.1px;
+  text-transform: uppercase;
+
+  color: $pr-main-color;
+  pointer-events: none;
+}
+
+/* ===== RIGHT TEXT 578x420 ===== */
+.welcome__content {
+  width: 578px;
+  height: 420px;
+
+  display: flex;
+  flex-direction: column;
+
+  padding-top: 6px;
+}
+
+/* 01 Welcome to Sitename */
+.welcome__top {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.welcome__num,
+.welcome__label {
+  font-family: $font-regular;
+  font-size: 14px;
+  color: $pr-main-color;
+}
+
+/* заголовок */
+.welcome__title {
+  font-family: $font-bold;
+  font-size: 37px;
+  line-height: 1.12;
+  color: $color-black;
+  margin-bottom: 18px;
+}
+
+/* абзаци */
+.welcome__text {
+  font-family: $font-regular;
+  font-size: 14px;
+  line-height: 1.75;
+  color: $pr-color-4;
+  opacity: 0.9;
+}
+
+.welcome__text + .welcome__text {
+  margin-top: 18px;
+}
+
+/* ===== ADAPTIVE ===== */
+@media (max-width: 1180px) {
+  .welcome__grid {
+    grid-template-columns: 1fr;
+    row-gap: 34px;
+    justify-content: start;
+  }
+
+  .welcome__card,
+  .welcome__content {
+    width: 100%;
+    height: auto;
+  }
+
+  .welcome__card {
+    aspect-ratio: 512 / 420;
+  }
+
+  .welcome__img {
+    width: 100%;
+    height: 100%;
+  }
+}

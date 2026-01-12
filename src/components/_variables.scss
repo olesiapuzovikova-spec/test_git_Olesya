@@ -1,0 +1,89 @@
+
+//lighten
+$pr-main-color: #03a9f4;
+$light-1-main-color: mix(#fff,$pr-main-color,40%);
+$light-2-main-color: mix(#fff,$pr-main-color,75%);
+$light-3-main-color: mix(#fff,$pr-main-color,90%);
+
+$pr-color-2:#f75e2e;
+$light-1-pr2-color: mix(#fff,$pr-color-2,40%);
+$light-2-pr2-color: mix(#fff,$pr-color-2,75%);
+$light-3-pr2-color: mix(#fff,$pr-color-2,90%);
+
+$pr-color-3: #ecfa4d;
+$light-1-pr3-color: mix(#fff,$pr-color-3,40%);
+$light-2-pr3-color: mix(#fff,$pr-color-3,75%);
+$light-3-pr3-color: mix(#fff,$pr-color-3,90%);
+
+$pr-color-4: #656a70;
+$light-1-pr4-color: mix(#fff,$pr-color-4,40%);
+$light-2-pr4-color: mix(#fff,$pr-color-4,75%);
+$light-3-pr4-color: mix(#fff,$pr-color-4,90%);
+//darken
+
+$dark-1-main-color: mix(#000,$pr-main-color, 20%);
+$dark-2-main-color: mix(#000,$pr-main-color, 50%);
+$dark-3-main-color: mix(#000,$pr-main-color, 65%);
+
+$dark-1-pr2-color: mix(#000,$pr-color-2, 20%);
+$dark-2-pr2-color: mix(#000,$pr-color-2, 50%);
+$dark-3-pr2-color: mix(#000,$pr-color-2, 65%);
+
+$dark-1-pr3-color: mix(#000,$pr-color-3, 20%);
+$dark-2-pr3-color: mix(#000,$pr-color-3, 50%);
+$dark-3-pr3-color: mix(#000,$pr-color-3, 65%);
+
+$dark-1-pr4-color: mix(#000,$pr-color-4, 20%);
+$dark-2-pr4-color: mix(#000,$pr-color-4, 50%);
+$dark-3-pr4-color: mix(#000,$pr-color-4, 65%);
+
+//fonts
+$font-regular:'Poppins-Regular';
+$font-bold:'Poppins-bold';
+$font-medium:'Poppins-Medium';
+$font-light:'Poppins-Light';
+$font-semibold:'Poppins-SemiBold';
+
+
+// colors (як у макеті D3#4 / D2#4)
+$color-d3: #d3d3d4;
+$color-d2: #d2d2d4;
+$color-black: #111;
+$color-bg: #ffffff;
+
+// typography sizes
+$h1-size: 35px;
+$h2-size: 33px;
+$h3-size: 27px;
+$h4-size: 22px;
+$h5-size: 17px;
+$h6-size: 15px;
+
+$color-d1: #d1d1d4;
+
+$ui-border: #dfe3e8;
+$ui-border-hover: #cfd6de;
+$ui-blue: #2f8cff;
+$ui-blue-soft: #eaf4ff;
+$ui-gray-text: #9aa0a6;
+$ui-text: #111;
+$ui-success: #36b37e;
+$ui-error: #ff5630;
+
+$dropdown-active-width: 300px; 
+
+$font-main: "Poppins", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+
+$topbar-bg: #0aa1de;    
+$white: #fff;
+
+$btn-ghost-bg: rgba(0, 0, 0, .12);
+$btn-ghost-border: rgba(255, 255, 255, .25);
+
+$btn-primary-bg: #f75e2e; 
+$btn-primary-bg-hover: #ea5526;
+
+$yellow: #ffd34d;
+$muted: rgba(255,255,255,.80);
+
+$container: 1320px;
