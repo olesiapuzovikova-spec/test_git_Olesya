@@ -1,0 +1,62 @@
+/* ===========================
+   FOOTER
+=========================== */
+
+.footer {
+    padding: 120px 0;
+}
+
+.footer-container {
+    width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 120px;
+}
+
+/* LEFT SIDE */
+.footer-left {
+    max-width: 350px;
+}
+
+.footer-logo {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.footer-desc {
+    margin: 25px 0 80px;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+.footer-copy {
+    font-size: 14px;
+    opacity: 0.6;
+}
+
+/* RIGHT COLUMNS */
+.footer-col {
+    min-width: 200px;
+}
+
+.footer-title {
+    font-size: 18px;
+    color: #e0c57a;
+    margin-bottom: 20px;
+}
+
+.footer-col li {
+    margin-bottom: 12px;
+}
+
+.footer-col a {
+    font-size: 15px;
+    opacity: 0.85;
+    transition: 0.3s;
+}
+
+.footer-col a:hover {
+    opacity: 1;
+}
